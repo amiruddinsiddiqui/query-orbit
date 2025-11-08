@@ -1,0 +1,7 @@
+python-service/venv/
+backend/target
+backend/src/main/resources
+
+.idea
+
+client/node_modules
